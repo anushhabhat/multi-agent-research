@@ -2,7 +2,7 @@
 
 An autonomous AI system that researches any company and produces a professional investment brief — powered by 6 specialized AI agents orchestrated with LangGraph. Features a self-reflection loop where a critic agent reviews output quality and routes the pipeline back for additional research if needed.
 
-![Python](https://img.shields.io/badge/Python-3.10+-blue) ![LangGraph](https://img.shields.io/badge/LangGraph-latest-green) ![Groq](https://img.shields.io/badge/Groq-LLaMA_3.3_70b-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-latest-red) ![License](https://img.shields.io/badge/License-MIT-yellow)
+![Python](https://img.shields.io/badge/Python-3.10+-blue) ![LangGraph](https://img.shields.io/badge/LangGraph-latest-green) ![Groq](https://img.shields.io/badge/Groq-LLaMA_3.3_70b-orange) ![Streamlit](https://img.shields.io/badge/Streamlit-latest-red)
 
 ---
 
@@ -176,7 +176,3 @@ Plus expandable sections for raw research, document summary, financials, and ris
 - [ ] Human-in-the-loop — add a step where the user can add context before the report agent runs
 
 ---
-
-## License
-
-MIT
